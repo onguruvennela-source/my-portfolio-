@@ -7,12 +7,11 @@ print("=" * 30)
 
 print("\nHi, I am Vennela")
 print("I am a student learning Full Stack Development.")
-print("From Tirupati, Andhra Pradesh")
+print("From Nellore, Andhra Pradesh")
 
 print("\n--- My Skills ---")
 print("1. Python")
 print("2. HTML")
-print("3. CSS")
 print("4. JavaScript")
 
 print("\n--- My Projects ---")
