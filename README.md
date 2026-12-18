@@ -1,12 +1,11 @@
 # My Portfolio - Python
 
-Hi, I am Vennela from Tirupati.
+Hi, I am Vennela from Nellore.
 I am learning Full Stack Development.
 
 ## My Skills
 - Python
 - HTML
-- CSS
 - JavaScript
 
 ## My Projects
